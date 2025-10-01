@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konversi Suhu - T1_XXX</title>
+    <script src="suhu.js" defer></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        .container {
+            max-width: 400px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: #f9f9f9;
+        }
+        input, select, button {
+            margin: 5px 0;
+            padding: 8px;
+            width: 100%;
+        }
+        .result {
+            margin-top: 15px;
+            padding: 10px;
+            background: #e6f7ff;
+            border: 1px solid #91d5ff;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Konversi Suhu</h2>
+        <label for="nilai">Masukkan Suhu:</label>
+        <input type="number" id="nilai" placeholder="Contoh: 100" required style="padding-left: 0px;">
+
+        <label for="dari">Dari:</label>
+        <select id="dari">
+            <option value="C">Celsius</option>
+            <option value="F">Fahrenheit</option>
+            <option value="R">Reamur</option>
+        </select>
+
+        <label for="ke">Ke:</label>
+        <select id="ke">
+            <option value="C">Celsius</option>
+            <option value="F">Fahrenheit</option>
+            <option value="R">Reamur</option>
+        </select>
+
+        <button onclick="konversiSuhu()">Konversi</button>
+
+        <div id="hasil" class="result"></div>
+    </div>
+</body>
+</html>
